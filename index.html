@@ -10,8 +10,9 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sampathdance.github.io/">
 <link rel="canonical" href="https://sampathdance.github.io/">
-<!-- For a nicer WhatsApp link preview, upload a 1200x630 photo next to this file and uncomment: -->
-<!-- <meta property="og:image" content="https://YOUR-SITE-ADDRESS/cover.jpg"> -->
+<meta property="og:image" content="https://sampathdance.github.io/photo.jpg">
+<meta property="og:image:width" content="340">
+<meta property="og:image:height" content="340">
 <meta name="theme-color" content="#2b1748">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,7 +93,7 @@
   .videos iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:14px;background:#000}
   .about{display:flex;gap:16px;align-items:center}
   .about p{margin:0}
-  .about img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--marigold)}
+  .about img{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--marigold);box-shadow:0 6px 18px rgba(43,23,72,.18)}
   .ig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(326px,100%),1fr));gap:18px;align-items:start}
   .ig-grid .instagram-media{background:#fff!important;border:1px solid var(--line)!important;border-radius:16px!important;box-shadow:none!important;margin:0!important;max-width:540px!important;width:100%!important;min-width:0!important;padding:0!important}
   .ig-placeholder{display:grid;place-items:center;min-height:460px;color:var(--muted);font-weight:600;text-decoration:none}
@@ -132,6 +133,7 @@
     .sticky{display:block}
     form{grid-template-columns:1fr}
     .nav a.small{display:none}
+    .about{align-items:flex-start}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -253,7 +255,7 @@
       <div class="section-head">
         <h2>See my work</h2>
         <div class="about">
-          <img id="about-photo" alt="Sampath, choreographer" width="84" height="84" hidden>
+          <img id="about-photo" alt="Sampath, choreographer" width="96" height="96" loading="lazy" decoding="async" hidden>
           <p class="muted">Hi, I'm Sampath 👋 A dancer &amp; choreographer from Whitefield, Bengaluru. Western and hip-hop are my core styles, and I blend them into Kannada lyrical pieces, couple dances and big group numbers at corporate celebrations. I build routines that first-timers can actually pull off, and enjoy.</p>
         </div>
       </div>
@@ -379,7 +381,7 @@
       "https://www.instagram.com/reel/De6088YSjT4/", // Radhimaa: solo performance
       "https://www.instagram.com/reel/CKJjOUQHtYf/"  // Kungumupove: duo
     ],
-    photo: "",                   // optional portrait shown next to "Hi, I'm Sampath", e.g. "photo.jpg" in this folder
+    photo: "photo.jpg",          // portrait shown next to "Hi, I'm Sampath" (file in this folder)
     youtube: "",                 // channel link, optional
     area: "Whitefield, Bengaluru", // shown in the hero and classes card (keep your street address off the public page)
     videoIds: []                 // optional YouTube / Shorts video IDs to embed, e.g. ["dQw4w9WgXcQ"]
